@@ -7,16 +7,15 @@ import Icon from "../components/Icon.astro";
 import CheckListItem from "../components/CheckListItem.astro";
 import professionalStaffImage from "../assets/professional-staff.jpg";
 import { Image } from "astro:assets";
-
 ---
 
 <Layout
-  title="Career Opportunities - Join Our Team | Viva Medical"
-  description="Join the Viva Medical healthcare team. We offer rewarding careers for qualified healthcare professionals with competitive salary, flexible schedules, and professional development."
+  title="Ευκαιρίες Καριέρας - Γίνετε Μέλος της Ομάδας μας | Viva Medical"
+  description="Γίνετε μέλος της ομάδας επαγγελματιών υγείας της Viva Medical. Προσφέρουμε ανταγωνιστικές αποδοχές, ευέλικτα ωράρια και ευκαιρίες επαγγελματικής εξέλιξης."
 >
   <PageHero
-    title="CAREER OPPORTUNITIES"
-    description="Viva Medical is a dynamic and rapidly growing healthcare services agency looking to grow our family of qualified healthcare professionals across multiple regions. We offer rewarding career opportunities for dedicated individuals who are passionate about providing exceptional patient care."
+    title="ΕΥΚΑΙΡΙΕΣ ΚΑΡΙΕΡΑΣ"
+    description="Η Viva Medical είναι ένας δυναμικός και ταχέως αναπτυσσόμενος οργανισμός παροχής υπηρεσιών υγείας, που αναζητά να διευρύνει την οικογένεια των εξειδικευμένων επαγγελματιών της σε πολλές περιοχές. Προσφέρουμε προοπτικές καριέρας για αφοσιωμένα άτομα με πάθος για την παροχή εξαιρετικής φροντίδας στους ασθενείς."
     image={teamProfessionalsImage}
   />
 
@@ -38,28 +37,27 @@ import { Image } from "astro:assets";
             <h2
               class="text-2xl lg:text-3xl font-bold text-theme-text-primary leading-tight"
             >
-              Education & Experience
+              Εκπαίδευση & Προϋπηρεσία
             </h2>
           </div>
           <!-- Section Description -->
           <p
             class="text-base lg:text-lg font-light leading-relaxed mb-6 text-theme-text-secondary"
           >
-            All potential candidates for hire as healthcare professionals must
-            meet standards established by the specific state licensing
-            requirements and Department of Health (DOH) minimum requirements to
-            service any patient within the domain of Viva Medical
-            healthcare services licensure.
+            Όλοι οι υποψήφιοι για πρόσληψη ως επαγγελματίες υγείας πρέπει να
+            πληρούν τις προϋποθέσεις που ορίζονται από τις άδειες ασκήσεως
+            επαγγέλματος και τις ελάχιστες απαιτήσεις του Υπουργείου Υγείας για
+            την εξυπηρέτηση ασθενών στο πλαίσιο των πιστοποιημένων υπηρεσιών
+            της Viva Medical.
           </p>
           <p
             class="text-base lg:text-lg font-light leading-relaxed text-theme-text-secondary"
           >
-            This agency strictly adheres to the state codes, rules, and
-            regulations governing the healthcare model requirements and
-            experience essential for healthcare services. A complete job
-            description is located in the agency Manual on Policy and
-            Procedures. A description may be obtained from the agency Human
-            Resources (HR) department.
+            Ο οργανισμός μας συμμορφώνεται πλήρως με τους κανονισμούς και τις
+            διατάξεις που διέπουν τα πρότυπα παροχής υπηρεσιών υγείας και την
+            απαραίτητη εμπειρία. Το πλήρες περίγραμμα της θέσης εργασίας
+            βρίσκεται στο Εγχειρίδιο Πολιτικών & Διαδικασιών και διατίθεται κατόπιν
+            αιτήματος από το τμήμα Ανθρώπινου Δυναμικού (HR).
           </p>
         </div>
 
@@ -69,7 +67,7 @@ import { Image } from "astro:assets";
             class="relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300"
           >
             <Image
-              alt="Healthcare team collaboration"
+              alt="Συνεργασία ομάδας επαγγελματιών υγείας"
               src={professionalStaffImage}
               class="w-full h-full object-cover"
             />
@@ -98,38 +96,36 @@ import { Image } from "astro:assets";
             <h2
               class="text-2xl lg:text-3xl font-bold text-theme-text-primary leading-tight"
             >
-              Position Requirements
+              Απαιτήσεις Θέσης
             </h2>
           </div>
           <!-- Requirements List -->
           <ul class="space-y-4">
             <CheckListItem
-              >Professional license for at least 1-2 years, with current
-              registration</CheckListItem
+              >Ενεργή άδεια ασκήσεως επαγγέλματος για τουλάχιστον 1-2 έτη</CheckListItem
             >
             <CheckListItem
-              >Knowledge of healthcare therapies and patient care procedures</CheckListItem
+              >Γνώση θεραπευτικών πρωτοκόλλων και διαδικασιών φροντίδας ασθενών</CheckListItem
             >
-            <CheckListItem>Proficient clinical skills</CheckListItem>
-            <CheckListItem>Good physical assessment skills</CheckListItem>
-            <CheckListItem>Excellent communication skills</CheckListItem>
-            <CheckListItem>Reliability, with a flexible schedule</CheckListItem>
+            <CheckListItem>Εξαιρετικές κλινικές δεξιότητες</CheckListItem>
+            <CheckListItem>Ικανότητα αξιολόγησης και κλινικής εκτίμησης</CheckListItem>
+            <CheckListItem>Άριστες επικοινωνιακές δεξιότητες</CheckListItem>
+            <CheckListItem>Συνέπεια και ευελιξία ωραρίου</CheckListItem>
             <CheckListItem
-              >Valid driver's license if not using public transportation</CheckListItem
-            >
-            <CheckListItem
-              >Graduate of an Accredited Healthcare Program, College or
-              University</CheckListItem
+              >Δίπλωμα οδήγησης σε ισχύ (σε περίπτωση μη χρήσης ΜΜΜ)</CheckListItem
             >
             <CheckListItem
-              >Minimum 1-2 years healthcare experience</CheckListItem
-            >
-            <CheckListItem>Current CPR/BLS certification</CheckListItem>
-            <CheckListItem
-              >Current professional liability insurance required</CheckListItem
+              >Πτυχίο αναγνωρισμένης σχολής επιστημών υγείας (ΑΕΙ/ΤΕΙ)</CheckListItem
             >
             <CheckListItem
-              >Knowledge of the Microsoft Outlook and MS Word</CheckListItem
+              >Ελάχιστη προϋπηρεσία 1-2 ετών στον τομέα της υγείας</CheckListItem
+            >
+            <CheckListItem>Πιστοποίηση ΚΑΡΠΑ / BLS σε ισχύ</CheckListItem>
+            <CheckListItem
+              >Ασφάλιση επαγγελματικής αστικής ευθύνης</CheckListItem
+            >
+            <CheckListItem
+              >Βασικές γνώσεις εφαρμογών γραφείου (MS Word, Outlook)</CheckListItem
             >
           </ul>
         </div>
@@ -156,7 +152,7 @@ import { Image } from "astro:assets";
                   <Icon name="star" size="lg" class="text-white w-8 h-8" />
                 </div>
                 <h3 class="text-2xl lg:text-3xl font-bold text-white">
-                  Why Work With Us
+                  Γιατί να Εργαστείτε Μαζί μας
                 </h3>
               </div>
               <ul class="space-y-5">
@@ -167,7 +163,7 @@ import { Image } from "astro:assets";
                     <Icon name="check" size="md" class="text-white" />
                   </div>
                   <span class="text-lg text-white font-medium"
-                    >Equal Opportunity Employer</span
+                    >Περιβάλλον Ίσων Ευκαιριών</span
                   >
                 </li>
                 <li class="flex items-start group">
@@ -177,7 +173,7 @@ import { Image } from "astro:assets";
                     <Icon name="check" size="md" class="text-white" />
                   </div>
                   <span class="text-lg text-white font-medium"
-                    >Competitive Salary</span
+                    >Ανταγωνιστικό Πακέτο Αποδοχών</span
                   >
                 </li>
                 <li class="flex items-start group">
@@ -187,7 +183,7 @@ import { Image } from "astro:assets";
                     <Icon name="check" size="md" class="text-white" />
                   </div>
                   <span class="text-lg text-white font-medium"
-                    >Full, Part-Time and Per Diem Positions Available</span
+                    >Δυνατότητα Πλήρους, Μερικής ή Ευέλικτης Απασχόλησης</span
                   >
                 </li>
               </ul>
@@ -203,14 +199,14 @@ import { Image } from "astro:assets";
                 <Icon name="document" size="lg" class="text-theme-primary" />
               </div>
               <h3 class="text-xl lg:text-2xl font-bold text-theme-text-primary">
-                Application Process
+                Διαδικασία Αίτησης
               </h3>
             </div>
             <p
               class="mb-5 text-base font-light leading-relaxed text-theme-text-secondary"
             >
-              Viva Medical requires all healthcare professional applicants
-              to complete the Personal Experience Screening Questionnaires.
+              Η Viva Medical ζητά από όλους τους υποψήφιους επαγγελματίες υγείας
+              να συμπληρώσουν το Ερωτηματολόγιο Αξιολόγησης Εμπειρίας.
             </p>
             <!-- Application Links -->
             <div class="space-y-3">
@@ -221,7 +217,7 @@ import { Image } from "astro:assets";
                 <div class="flex items-center">
                   <Icon name="document" size="md" class="mr-3 flex-shrink-0" />
                   <span class="text-base lg:text-lg"
-                    >Request a Screening Questionnaire</span
+                    >Αίτηση Ερωτηματολογίου Αξιολόγησης</span
                   >
                 </div>
                 <Icon
@@ -237,7 +233,7 @@ import { Image } from "astro:assets";
                 <div class="flex items-center">
                   <Icon name="document" size="md" class="mr-3 flex-shrink-0" />
                   <span class="text-base lg:text-lg"
-                    >Request an Employment Application</span
+                    >Αίτηση Πρόσληψης & Εργασίας</span
                   >
                 </div>
                 <Icon
@@ -252,7 +248,7 @@ import { Image } from "astro:assets";
               >
                 <div class="flex items-center">
                   <Icon name="document" size="md" class="mr-3 flex-shrink-0" />
-                <span class="text-base lg:text-lg">Request a Reference Form</span>
+                  <span class="text-base lg:text-lg">Αίτηση Φόρμας Συστάσεων</span>
                 </div>
                 <Icon
                   name="chevron-right"
@@ -279,22 +275,22 @@ import { Image } from "astro:assets";
           <h2
             class="text-2xl lg:text-3xl font-bold text-theme-text-primary leading-tight"
           >
-            Training
+            Εκπαίδευση & Κατάρτιση
           </h2>
         </div>
 
         <p
           class="text-base font-light leading-relaxed text-theme-text-secondary mb-4"
         >
-          Once a candidate has met the pre-hiring requirements, the agency
-          schedules the healthcare professional for essential training prior to
-          servicing any patient.
+          Μόλις ολοκληρωθεί η διαδικασία προεπιλογής, ο οργανισμός εντάσσει τον
+          επαγγελματία υγείας στο υποχρεωτικό πρόγραμμα εκπαίδευσης πριν από την
+          ανάληψη φροντίδας ασθενών.
         </p>
         <p
           class="text-base font-light leading-relaxed text-theme-text-secondary"
         >
-          The agency training program incorporates both a clinical and didactic
-          component.
+          Το εκπαιδευτικό πρόγραμμα περιλαμβάνει τόσο κλινική πρακτική όσο και
+          θεωρητική κατάρτιση.
         </p>
       </div>
 
@@ -306,19 +302,19 @@ import { Image } from "astro:assets";
             class="bg-gradient-to-br from-theme-surface-muted to-theme-surface-hover rounded-2xl p-8 border border-theme-border h-full"
           >
             <h3 class="text-xl font-bold text-theme-text-primary mb-4">
-              Training Resources
+              Εκπαιδευτικό Υλικό
             </h3>
             <p
               class="text-base font-light leading-relaxed text-theme-text-secondary mb-6"
             >
-              Specific equipment operation training and procedures may be viewed
-              through our comprehensive training resources.
+              Η εκπαίδευση στη χρήση εξοπλισμού και στα σχετικά πρωτόκολλα
+              είναι διαθέσιμη μέσω των εκπαιδευτικών μας πόρων.
               <a
                 href="/contact"
                 class="text-theme-primary hover:text-theme-primary-dark font-semibold transition-colors"
-                >Request training access</a
+                >Ζητήστε πρόσβαση στην εκπαίδευση</a
               >
-              Click on equipment training for detailed video resources.
+              για να παρακολουθήσετε αναλυτικά εκπαιδευτικά βίντεο.
             </p>
             <ul class="space-y-3">
               <li class="flex items-start">
@@ -328,7 +324,7 @@ import { Image } from "astro:assets";
                   class="text-theme-primary mr-3 mt-1 flex-shrink-0"
                 />
                 <span class="text-base text-theme-text-secondary"
-                  >Infusion pump training</span
+                  >Εκπαίδευση στις αντλίες έγχυσης</span
                 >
               </li>
               <li class="flex items-start">
@@ -338,7 +334,7 @@ import { Image } from "astro:assets";
                   class="text-theme-primary mr-3 mt-1 flex-shrink-0"
                 />
                 <span class="text-base text-theme-text-secondary"
-                  >Ambulatory infusion system training</span
+                  >Εκπαίδευση σε φορητά συστήματα έγχυσης</span
                 >
               </li>
               <li class="flex items-start">
@@ -348,7 +344,7 @@ import { Image } from "astro:assets";
                   class="text-theme-primary mr-3 mt-1 flex-shrink-0"
                 />
                 <span class="text-base text-theme-text-secondary"
-                  >Medical device training</span
+                  >Εκπαίδευση σε ιατροτεχνολογικό εξοπλισμό</span
                 >
               </li>
               <li class="flex items-start">
@@ -358,7 +354,7 @@ import { Image } from "astro:assets";
                   class="text-theme-primary mr-3 mt-1 flex-shrink-0"
                 />
                 <span class="text-base text-theme-text-secondary"
-                  >Infusion therapy training</span
+                  >Εκπαίδευση στη θεραπεία έγχυσης</span
                 >
               </li>
               <li class="flex items-start">
@@ -368,7 +364,7 @@ import { Image } from "astro:assets";
                   class="text-theme-primary mr-3 mt-1 flex-shrink-0"
                 />
                 <span class="text-base text-theme-text-secondary"
-                  >Patient care protocols</span
+                  >Πρωτόκολλα φροντίδας ασθενών</span
                 >
               </li>
               <li class="flex items-start">
@@ -378,7 +374,7 @@ import { Image } from "astro:assets";
                   class="text-theme-primary mr-3 mt-1 flex-shrink-0"
                 />
                 <span class="text-base text-theme-text-secondary"
-                  >Clinical guidelines</span
+                  >Κλινικές κατευθυντήριες οδηγίες</span
                 >
               </li>
             </ul>
@@ -391,17 +387,16 @@ import { Image } from "astro:assets";
             class="bg-gradient-to-br from-theme-accent-sky/10 to-theme-accent-sky/5 rounded-2xl p-8 border border-theme-accent-sky/20 h-full"
           >
             <h3 class="text-xl font-bold text-theme-text-primary mb-4">
-              Sexual Harassment Prevention Training
+              Εκπαίδευση Πρόληψης Παρενόχλησης στον Χώρο Εργασίας
             </h3>
             <p
               class="text-base font-light leading-relaxed text-theme-text-secondary mb-6"
             >
-              The Sexual Harassment Training video was prepared by the Secretary
-              of Labor for the State. Both the Governing Authority and all
-              employees of Viva Medical are required to review the Sexual
-              Harassment Prevention Policy and Training. A copy of the agency
-              policy and procedure document is available at your request. An
-              acknowledgement form must be signed and returned to the agency.
+              Όλα τα στελέχη και το προσωπικό της Viva Medical υποχρεούνται να
+              ολοκληρώσουν την εκπαίδευση και να ενημερωθούν για την πολιτική
+              πρόληψης της παρενόχλησης. Το σχετικό έγγραφο πολιτικής είναι
+              διαθέσιμο κατόπιν αιτήματος και απαιτείται η υπογραφή σχετικής
+              δήλωσης αποδοχής.
             </p>
             <div class="space-y-3 mb-6">
               <a
@@ -413,7 +408,7 @@ import { Image } from "astro:assets";
                   size="md"
                   class="mr-2 group-hover:translate-x-1 transition-transform duration-300 flex-shrink-0"
                 />
-                <span>Request Prevention Training Part 1</span>
+                <span>Αίτηση Εκπαίδευσης Πρόληψης - Μέρος 1</span>
               </a>
               <a
                 href="/contact"
@@ -424,19 +419,25 @@ import { Image } from "astro:assets";
                   size="md"
                   class="mr-2 group-hover:translate-x-1 transition-transform duration-300 flex-shrink-0"
                 />
-                <span
-                  >Request Prevention Training Part 2: Case Studies</span
-                >
+                <span>Αίτηση Εκπαίδευσης Πρόληψης - Μέρος 2: Μελέτες Περιπτώσεων</span>
               </a>
             </div>
             <div class="bg-white rounded-xl p-6 border border-blue-200">
               <p class="text-gray-700 mb-2 text-sm">
-                <strong class="text-gray-900">Submit forms:</strong>
-                <a href="/contact" class="text-theme-primary hover:text-theme-primary-dark font-semibold transition-colors ml-2">Contact Human Resources</a>
+                <strong class="text-gray-900">Υποβολή εντύπων:</strong>
+                <a
+                  href="/contact"
+                  class="text-theme-primary hover:text-theme-primary-dark font-semibold transition-colors ml-2"
+                  >Επικοινωνία με το HR</a
+                >
               </p>
               <p class="text-gray-700 text-sm">
-                <strong class="text-gray-900">Questions?</strong>
-                <a href="/contact" class="ml-2 text-theme-primary hover:text-theme-primary-dark font-semibold transition-colors">Contact the administrator</a>
+                <strong class="text-gray-900">Ερωτήσεις;</strong>
+                <a
+                  href="/contact"
+                  class="ml-2 text-theme-primary hover:text-theme-primary-dark font-semibold transition-colors"
+                  >Επικοινωνήστε με τη διοίκηση</a
+                >
               </p>
             </div>
           </div>
@@ -447,11 +448,11 @@ import { Image } from "astro:assets";
 
   <!-- Final CTA Section -->
   <CallToActionSection
-    heading="Begin Your Rewarding Healthcare Career"
-    subheading="Join a team of dedicated professionals making a real difference in patients' lives. We offer competitive benefits, ongoing training, and the opportunity to grow with a regional leader in healthcare services."
-    primaryButtonText="Apply Today"
+    heading="Ξεκινήστε μια Επιτυχημένη Καριέρα στην Υγεία"
+    subheading="Γίνετε μέλος μιας ομάδας επαγγελματιών που κάνει πραγματική διαφορά στη ζωή των ασθενών. Προσφέρουμε ανταγωνιστικά προνόμια, συνεχή κατάρτιση και ευκαιρίες εξέλιξης σε έναν κορυφαίο οργανισμό υγείας."
+    primaryButtonText="Κάντε Αίτηση Σήμερα"
     primaryButtonLink="/contact"
-    secondaryButtonText="Have Questions?"
+    secondaryButtonText="Έχετε Ερωτήσεις;"
     secondaryButtonLink="/contact"
   />
 </Layout>

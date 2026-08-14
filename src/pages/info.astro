@@ -5,7 +5,7 @@ import CallToActionSection from "../components/CallToActionSection.astro";
 import faqHeroImage from "../assets/service-detail.jpg";
 import Heading from "../components/Heading.astro";
 import FaqAccordion from "../components/FaqAccordion.astro";
-import faqs from "../data/faqs.json";
+import faqs from "../data/faqs.en.json";
 
 const faqLd = {
   "@context": "https://schema.org",
@@ -22,19 +22,19 @@ const faqLd = {
 ---
 
 <Layout
-  title="FAQ - Frequently Asked Questions | Viva Medical"
-  description="Find clear answers about our services, eligibility, appointments, and what to expect from professional care at home."
+  title="Συχνές Ερωτήσεις (FAQ) | Viva Medical"
+  description="Βρείτε ξεκάθαρες απαντήσεις σχετικά με τις υπηρεσίες μας, τα κριτήρια επιλεξιμότητας, τα ραντεβού και όσα πρέπει να γνωρίζετε για την επαγγελματική φροντίδα στο σπίτι."
 >
   <PageHero
-    title="FREQUENTLY ASKED QUESTIONS"
-    description="Clear answers about our services, coverage, and care—so you can make confident decisions for yourself or a loved one."
+    title="ΣΥΧΝΕΣ ΕΡΩΤΗΣΕΙΣ"
+    description="Ξεκάθαρες απαντήσεις σχετικά με τις υπηρεσίες, την κάλυψη και τη φροντίδα μας — ώστε να λαμβάνετε σίγουρες αποφάσεις για εσάς ή τους αγαπημένους σας."
     image={faqHeroImage}
   />
 
   <section class="section bg-gradient-to-b from-theme-surface-muted to-theme-surface">
     <div class="container">
       <div class="narrow mx-auto text-center mb-8">
-        <Heading level="h2" align="center"> Frequently Asked Questions </Heading>
+        <Heading level="h2" align="center"> Συχνές Ερωτήσεις </Heading>
       </div>
       <div class="max-w-5xl mx-auto">
         <FaqAccordion items={faqs} />
@@ -48,9 +48,9 @@ const faqLd = {
     set:html={JSON.stringify(faqLd)}></script>
 
   <CallToActionSection
-    heading="Still Have Questions?"
-    subheading="Our healthcare team is here to help answer any additional questions you may have about our services. Contact us today to learn more about how we can support your healthcare needs."
-    primaryButtonText="Contact Us"
+    heading="Έχετε Ακόμα Ερωτήσεις;"
+    subheading="Η ομάδα υγείας μας είναι στη διάθεσή σας για να απαντήσει σε οποιαδήποτε επιπλέον απορία έχετε σχετικά με τις υπηρεσίες μας. Επικοινωνήστε μαζί μας σήμερα για να μάθετε πώς μπορούμε να καλύψουμε τις ανάγκες σας."
+    primaryButtonText="Επικοινωνήστε Μαζί μας"
     primaryButtonLink="/contact"
   />
 </Layout>

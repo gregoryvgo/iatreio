@@ -4,39 +4,73 @@ import patientCareImage from "../assets/about-main.jpg";
 import staffImage from "../assets/team-professionals.jpg";
 import Card from "./Card.astro";
 
-const services = [
-  {
-    title: "In-Home Healthcare",
-    summary: "Medical treatments and infusions delivered in your home.",
-    image: infusionImage,
-    link: "/services#professional-healthcare-services",
-  },
-  {
-    title: "Care Coordination",
-    summary: "Complete care management from intake to ongoing treatment.",
-    image: patientCareImage,
-    link: "/services#our-patient-care",
-  },
-  {
-    title: "Licensed Professionals",
-    summary: "Multi-state licensed nurses delivering quality care.",
-    image: staffImage,
-    link: "/services#our-staff",
-  },
-];
+// Ανίχνευση γλώσσας
+const currentLocale = Astro.currentLocale || "el";
+const isEnglish = currentLocale === "en";
+
+// Δεδομένα ανά γλώσσα
+const content = isEnglish
+  ? {
+      subtitle: "What We Do",
+      title: "Our Services",
+      services: [
+        {
+          title: "In-Home Healthcare",
+          summary: "Medical treatments and infusions delivered in your home.",
+          image: infusionImage,
+          link: "/en/services#professional-healthcare-services",
+        },
+        {
+          title: "Care Coordination",
+          summary: "Complete care management from intake to ongoing treatment.",
+          image: patientCareImage,
+          link: "/en/services#our-patient-care",
+        },
+        {
+          title: "Licensed Professionals",
+          summary: "Multi-state licensed nurses delivering quality care.",
+          image: staffImage,
+          link: "/en/services#our-staff",
+        },
+      ],
+    }
+  : {
+      subtitle: "ΤΙ ΚΑΝΟΥΜΕ",
+      title: "Οι Υπηρεσίες μας",
+      services: [
+        {
+          title: "Κατ' Οίκον Νοσηλεία",
+          summary: "Ιατρικές θεραπείες και εγχύσεις φαρμάκων στην άνεση του σπιτιού σας.",
+          image: infusionImage,
+          link: "/services#professional-healthcare-services",
+        },
+        {
+          title: "Συντονισμός Φροντίδας",
+          summary: "Ολοκληρωμένη διαχείριση ασθενούς από την εισαγωγή έως τη συνεχή θεραπεία.",
+          image: patientCareImage,
+          link: "/services#our-patient-care",
+        },
+        {
+          title: "Πιστοποιημένοι Επαγγελματίες",
+          summary: "Έμπειρο νοσηλευτικό προσωπικό με επίσημη άδεια άσκησης επαγγέλματος.",
+          image: staffImage,
+          link: "/services#our-staff",
+        },
+      ],
+    };
 ---
 
 <div class="container">
   <div class="text-center mb-12">
     <p class="text-sm font-medium tracking-widest uppercase text-theme-primary mb-4">
-      What We Do
+      {content.subtitle}
     </p>
-    <h2>Our Services</h2>
+    <h2>{content.title}</h2>
   </div>
 
   <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
     {
-      services.map((service) => (
+      content.services.map((service) => (
         <Card
           title={service.title}
           summary={service.summary}

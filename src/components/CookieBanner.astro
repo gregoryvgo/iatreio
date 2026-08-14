@@ -1,0 +1,107 @@
+---
+// src/components/CookieBanner.astro
+const currentLocale = Astro.currentLocale || "el";
+const isEnglish = currentLocale === "en";
+
+const t = isEnglish
+  ? {
+      title: "Privacy & Cookie Policy",
+      text: "We use cookies to enhance your browsing experience, optimize site performance, and securely process contact requests in accordance with GDPR.",
+      privacyLinkText: "Read our Privacy Policy",
+      privacyHref: "/en/privacy-policy",
+      accept: "Accept All",
+      decline: "Decline",
+    }
+  : {
+      title: "Προστασία Δεδομένων & Cookies",
+      text: "Χρησιμοποιούμε cookies για τη βελτιστοποίηση της εμπειρίας σας, την ανάλυση επισκεψιμότητας και την ασφαλή επεξεργασία αιτημάτων επικοινωνίας σύμφωνα με τον GDPR.",
+      privacyLinkText: "Πολιτική Απορρήτου & GDPR",
+      privacyHref: "/privacy-policy",
+      accept: "Αποδοχή Όλων",
+      decline: "Απόρριψη",
+    };
+---
+
+<div
+  id="cookie-banner"
+  class="fixed bottom-4 left-4 right-4 md:left-auto md:right-6 md:max-w-lg z-[100] bg-theme-surface border border-theme-border rounded-2xl shadow-2xl p-5 md:p-6 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300"
+  role="region"
+  aria-label="GDPR Cookie Consent"
+>
+  <div class="flex items-start gap-4">
+    <!-- Icon -->
+    <div class="p-2.5 rounded-xl bg-theme-primary/10 text-theme-primary shrink-0 mt-0.5">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+      </svg>
+    </div>
+
+    <!-- Content -->
+    <div class="flex-1">
+      <h3 class="text-base font-semibold text-theme-text-primary mb-1">
+        {t.title}
+      </h3>
+      <p class="text-xs sm:text-sm text-theme-text-secondary leading-relaxed mb-3">
+        {t.text}{" "}
+        <a
+          href={t.privacyHref}
+          class="underline font-medium text-theme-primary hover:text-theme-primary-dark transition-colors"
+        >
+          {t.privacyLinkText}
+        </a>.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3 pt-1">
+        <button
+          id="cookie-accept"
+          type="button"
+          class="flex-1 px-4 py-2 bg-theme-primary hover:bg-theme-primary-dark text-white text-xs sm:text-sm font-semibold rounded-lg shadow-sm hover:shadow transition-all duration-200"
+        >
+          {t.accept}
+        </button>
+        <button
+          id="cookie-decline"
+          type="button"
+          class="px-4 py-2 border border-theme-border hover:bg-theme-surface-hover text-theme-text-secondary hover:text-theme-text-primary text-xs sm:text-sm font-medium rounded-lg transition-all duration-200"
+        >
+          {t.decline}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function setupCookieBanner() {
+    const banner = document.getElementById("cookie-banner");
+    const acceptBtn = document.getElementById("cookie-accept");
+    const declineBtn = document.getElementById("cookie-decline");
+
+    if (!banner || !acceptBtn || !declineBtn) return;
+    if (banner.dataset.bound === "true") return;
+    banner.dataset.bound = "true";
+
+    const consent = localStorage.getItem("cookie_consent");
+
+    // Αν ο χρήστης δεν έχει απαντήσει ακόμα, εμφανίζεται ομαλά μετά από 600ms
+    if (!consent) {
+      setTimeout(() => {
+        banner.classList.remove("translate-y-24", "opacity-0", "pointer-events-none");
+        banner.classList.add("translate-y-0", "opacity-100", "pointer-events-auto");
+      }, 600);
+    }
+
+    const hideBanner = (status: "accepted" | "declined") => {
+      localStorage.setItem("cookie_consent", status);
+      banner.classList.remove("translate-y-0", "opacity-100", "pointer-events-auto");
+      banner.classList.add("translate-y-24", "opacity-0", "pointer-events-none");
+    };
+
+    acceptBtn.addEventListener("click", () => hideBanner("accepted"));
+    declineBtn.addEventListener("click", () => hideBanner("declined"));
+  }
+
+  setupCookieBanner();
+  document.addEventListener("astro:page-load", setupCookieBanner);
+</script>

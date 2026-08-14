@@ -1,0 +1,108 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../../components/PageHero.astro";
+import contactImage from "../../assets/contact-image.jpg";
+---
+
+<Layout
+  title="Privacy Policy & GDPR Compliance | Viva Medical"
+  description="Official Data Protection & Privacy Statement in accordance with EU Regulation 2016/679 (GDPR) for Viva Medical healthcare services."
+>
+  <PageHero
+    title="PRIVACY POLICY & GDPR"
+    description="Committed to safeguarding your personal information, patient confidentiality, and digital privacy."
+    image={contactImage}
+  />
+
+  <section class="section bg-theme-surface py-16">
+    <div class="container max-w-4xl mx-auto px-4">
+      <div class="prose prose-lg max-w-none text-theme-text-secondary">
+        
+        <p class="text-sm text-theme-text-muted mb-8">
+          Last Updated: {new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+        </p>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          1. Data Controller & Scope
+        </h2>
+        <p class="mb-6 leading-relaxed">
+          <strong>Viva Medical</strong> ("the Company", "we", "us", "our"), operating as a Data Controller in accordance with the General Data Protection Regulation (EU 2016/679 - "GDPR") and applicable data protection laws, is dedicated to maintaining the highest standards of data security, confidentiality, and integrity.
+        </p>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          2. Categories of Data We Process
+        </h2>
+        <p class="mb-4 leading-relaxed">
+          In providing our home healthcare and medical services, we collect only strictly necessary data:
+        </p>
+        <ul class="list-disc pl-6 mb-6 space-y-2">
+          <li>
+            <strong>Identity & Contact Information:</strong> Full name, telephone number, email address, and residential address for home health visits, provided directly via our contact form or phone correspondence.
+          </li>
+          <li>
+            <strong>Special Categories of Data (Health Data - Article 9 GDPR):</strong> Medical history, diagnoses, medication details, and specific care instructions. These are processed exclusively by licensed healthcare professionals bound by medical secrecy.
+          </li>
+          <li>
+            <strong>Technical & Browsing Data:</strong> IP address, device/browser details, operating system, and anonymous analytics collected via functional cookies.
+          </li>
+        </ul>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          3. Legal Bases & Purposes of Processing
+        </h2>
+        <p class="mb-4 leading-relaxed">
+          We process personal and health data under the following legitimate grounds:
+        </p>
+        <ul class="list-disc pl-6 mb-6 space-y-2">
+          <li><strong>Performance of Contract / Pre-contractual Steps (Art. 6(1)(b) GDPR):</strong> To respond to inquiries and coordinate tailored in-home medical care.</li>
+          <li><strong>Provision of Healthcare & Medical Assessment (Art. 9(2)(h) GDPR):</strong> For administering medical treatments, nursing procedures, and healthcare management by certified personnel.</li>
+          <li><strong>Compliance with Legal Obligations (Art. 6(1)(c) GDPR):</strong> Mandatory health records archiving, billing, and regulatory compliance.</li>
+          <li><strong>Consent (Art. 6(1)(a) GDPR):</strong> For non-essential cookies and explicit communication opt-ins.</li>
+        </ul>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          4. Data Security & Medical Confidentiality
+        </h2>
+        <p class="mb-6 leading-relaxed">
+          We employ state-of-the-art technical and organizational measures (including SSL/TLS encryption, restricted access controls, and secure data backups) to prevent unauthorized access, loss, or disclosure. All medical staff and administrators are legally bound by strict confidentiality and professional secrecy obligations.
+        </p>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          5. Data Retention
+        </h2>
+        <p class="mb-6 leading-relaxed">
+          Contact inquiries are retained only for the duration required to handle the request. Patient medical records are retained in compliance with statutory medical archiving regulations (typically 10 to 20 years).
+        </p>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          6. Cookie Policy
+        </h2>
+        <p class="mb-6 leading-relaxed">
+          We use strictly necessary cookies to ensure correct website operation and remember your preferences (such as language and theme). No third-party profiling or advertising cookies are deployed without your prior explicit consent. Preferences can be updated at any time via our Cookie Banner.
+        </p>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          7. Your Rights Under GDPR
+        </h2>
+        <p class="mb-4 leading-relaxed">
+          Pursuant to Articles 15–22 of the GDPR, you have the right to:
+        </p>
+        <ul class="list-disc pl-6 mb-6 space-y-2">
+          <li><strong>Right of Access:</strong> Obtain confirmation and copies of your personal data.</li>
+          <li><strong>Right to Rectification:</strong> Request correction of inaccurate information.</li>
+          <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Subject to statutory medical record retention laws.</li>
+          <li><strong>Right to Restriction of Processing & Right to Object.</strong></li>
+          <li><strong>Right to Data Portability.</strong></li>
+          <li><strong>Right to Lodge a Complaint:</strong> With the competent Data Protection Supervisory Authority.</li>
+        </ul>
+
+        <h2 class="text-2xl lg:text-3xl font-bold text-theme-text-primary mb-4 border-b border-theme-border pb-2">
+          8. Contact & Data Protection Inquiries
+        </h2>
+        <p class="leading-relaxed">
+          To exercise your rights or request further clarification regarding our data practices, please contact us via our <a href="/en/contact" class="text-theme-primary font-semibold underline">contact page</a> or email us directly.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>

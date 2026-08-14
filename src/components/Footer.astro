@@ -1,6 +1,11 @@
 ---
 import Icon from "./Icon.astro";
-import nav from "../data/navigation.json";
+import navEl from "../data/navigation.el.json";
+import navEn from "../data/navigation.en.json";
+
+const currentLocale = Astro.currentLocale || "el";
+const nav = currentLocale === "en" ? navEn : navEl;
+const isEnglish = currentLocale === "en";
 ---
 
 <footer class="bg-theme-primary-darker text-white py-8">
@@ -58,10 +63,13 @@ import nav from "../data/navigation.json";
         {nav.brand.name}
       </h3>
       <p
-        class="text-sm text-center lg:text-left leading-relaxed max-w-md lg:max-w-none"
+        class="text-sm text-center lg:text-left leading-relaxed max-w-md lg:max-w-none text-white/90"
       >
-        Professional Healthcare Services serving communities across the region
-        with compassionate, expert care delivered directly to your home.
+        {
+          isEnglish
+            ? "Professional Healthcare Services serving communities across the region with compassionate, expert care delivered directly to your home."
+            : "Επαγγελματικές Υπηρεσίες Υγείας που εξυπηρετούν κοινότητες σε όλη την περιφέρεια, με ανθρώπινη και εξειδικευμένη φροντίδα απευθείας στο σπίτι σας."
+        }
       </p>
     </div>
   </div>

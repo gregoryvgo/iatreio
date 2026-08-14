@@ -12,32 +12,32 @@
   "links": [
     {
       "label": "Home",
-      "href": "/",
+      "href": "/en",
       "icon": "home"
     },
     {
       "label": "About Us",
-      "href": "/about",
+      "href": "/en/about",
       "icon": "info"
     },
     {
       "label": "Services",
-      "href": "/services",
+      "href": "/en/services",
       "icon": "clipboard"
     },
     {
       "label": "Careers",
-      "href": "/careers",
+      "href": "/en/careers",
       "icon": "users"
     },
     {
       "label": "Info",
-      "href": "/info",
+      "href": "/en/info",
       "icon": "book"
     }
   ],
   "cta": {
     "label": "Contact Us",
-    "href": "/contact"
+    "href": "/en/contact"
   }
 }

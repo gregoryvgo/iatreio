@@ -2,42 +2,18 @@
 import Layout from "../layouts/Layout.astro";
 import PageHero from "../components/PageHero.astro";
 import contactImage from "../assets/contact-image.jpg";
-import nav from "../data/navigation.json";
+import nav from "../data/navigation.el.json";
 ---
 
 <Layout
-  title="Contact Us - Get in Touch | Viva Medical"
-  description="Contact Viva Medical for professional healthcare services. Reach our team by phone or visit our Springfield office. Monday-Saturday service."
+  title="Επικοινωνία - Ελάτε σε Επαφή Μαζί μας | Viva Medical"
+  description="Επικοινωνήστε με τη Viva Medical για επαγγελματικές υπηρεσίες υγείας. Καλέστε την ομάδα μας ή επισκεφθείτε τα γραφεία μας. Εξυπηρέτηση Δευτέρα-Σάββατο."
 >
   <PageHero
-    title="CONTACT US"
-    description="We're here to help you navigate your healthcare needs with ease. Whether you have questions, need support, or want to discuss our services, our team is ready to listen and assist you every step of the way."
+    title="ΕΠΙΚΟΙΝΩΝΙΑ"
+    description="Είμαστε εδώ για να σας βοηθήσουμε να καλύψετε τις ανάγκες υγείας σας με ευκολία. Είτε έχετε ερωτήσεις, είτε χρειάζεστε υποστήριξη ή θέλετε να συζητήσουμε για τις υπηρεσίες μας, η ομάδα μας είναι έτοιμη να σας ακούσει και να σας καθοδηγήσει σε κάθε βήμα."
     image={contactImage}
   />
-
-  <!-- <div class="mb-4 w-full min-h-80 bg-[#E6F4F6]">
-    <div class="flex flex-col items-center justify-center h-full p-8">
-      <div class="text-center">
-        <p
-          class="text-base font-semibold uppercase tracking-wide text-blue-600"
-        >
-          Contact Us
-        </p>
-        <h2
-          class="font-heading mb-6 font-bold tracking-tight text-gray-900 sm:text-3xl"
-        >
-          Get in Touch
-        </h2>
-        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
-          We're here to help you navigate your needs with ease. Whether you have
-          questions, need support, or want to discuss a project, our team is
-          ready to listen. Get in touch using the contact form, drop us an
-          email, or simply give us a call. We're excited to connect and
-          collaborate towards your success.
-        </p>
-      </div>
-    </div>
-  </div> -->
 
   <section
     class="section bg-gradient-to-b from-theme-surface-muted to-theme-surface"
@@ -48,10 +24,9 @@ import nav from "../data/navigation.json";
         <div class="grid md:grid-cols-2">
           <div class="h-full mt-3 mb-12 pr-6">
             <p class="mt-3 mb-12 text-lg text-theme-text-primary">
-              <!-- Changed text color to black -->
-              We're committed to providing exceptional healthcare services and support.
-              Our team is here to help you navigate your healthcare needs with compassion
-              and professionalism. Contact us today to learn more about our services.
+              Δεσμευόμαστε να παρέχουμε εξαιρετικές υπηρεσίες υγείας και ουσιαστική υποστήριξη.
+              Η ομάδα μας είναι δίπλα σας για να διαχειριστεί τις ανάγκες σας με ενσυναίσθηση
+              και επαγγελματισμό. Επικοινωνήστε μαζί μας σήμερα για να μάθετε περισσότερα.
             </p>
             <ul class="mb-6 md:mb-0">
               <li class="flex">
@@ -71,14 +46,12 @@ import nav from "../data/navigation.json";
                   <h3
                     class="mb-2 text-lg font-medium leading-6 text-theme-text-primary"
                   >
-                    Our Address
+                    Η Διεύθυνσή μας
                   </h3>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
                     {nav.contact.addressLine1}
                   </p>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
                     {nav.contact.addressLine2}
                   </p>
                 </div>
@@ -102,14 +75,12 @@ import nav from "../data/navigation.json";
                   <h3
                     class="mb-2 text-lg font-medium leading-6 text-theme-text-primary"
                   >
-                    Contact
+                    Στοιχεία Επικοινωνίας
                   </h3>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
-                    Phone: {nav.contact.phone}
+                    Τηλέφωνο: {nav.contact.phone}
                   </p>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
                     Email: {nav.contact.email}
                   </p>
                 </div>
@@ -131,19 +102,16 @@ import nav from "../data/navigation.json";
                   <h3
                     class="mb-2 text-lg font-medium leading-6 text-theme-text-primary"
                   >
-                    Working hours
+                    Ωράριο Λειτουργίας
                   </h3>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
-                    Monday - Friday: 08:00 - 18:00
+                    Δευτέρα - Παρασκευή: 08:00 - 18:00
                   </p>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
-                    Saturday: 09:00 - 15:00
+                    Σάββατο: 09:00 - 15:00
                   </p>
                   <p class="text-theme-text-primary">
-                    <!-- Changed text color to black -->
-                    Sunday: Emergency services only
+                    Κυριακή: Μόνο για επείγοντα περιστατικά
                   </p>
                 </div>
               </li>
@@ -154,7 +122,7 @@ import nav from "../data/navigation.json";
             id="form"
           >
             <h2 class="mb-6 text-2xl font-bold text-theme-text-primary">
-              Ready to Get Started?
+              Έτοιμοι να Ξεκινήσουμε;
             </h2>
             <form id="contactForm">
               <div class="mb-6">
@@ -163,11 +131,11 @@ import nav from "../data/navigation.json";
                     <label
                       for="name"
                       class="block pb-2 text-xs font-semibold uppercase tracking-wider text-theme-text-primary"
-                    >Name</label><input
+                    >Ονοματεπώνυμο</label><input
                       type="text"
                       id="name"
                       autocomplete="given-name"
-                      placeholder="Your name"
+                      placeholder="Το ονοματεπώνυμό σας"
                       class="mb-2 w-full rounded-lg bg-white ring-1 ring-gray-300 focus:ring-2 focus:ring-theme-primary focus:outline-none py-3 pl-4 pr-4 text-theme-text-primary sm:mb-0 transition-all duration-200"
                       name="name"
                       required
@@ -177,11 +145,11 @@ import nav from "../data/navigation.json";
                     <label
                       for="email"
                       class="block pb-2 text-xs font-semibold uppercase tracking-wider text-theme-text-primary"
-                    >Email address</label><input
+                    >Διεύθυνση Email</label><input
                       type="email"
                       id="email"
                       autocomplete="email"
-                      placeholder="Your email address"
+                      placeholder="Το email σας"
                       class="mb-2 w-full rounded-lg bg-white ring-1 ring-gray-300 focus:ring-2 focus:ring-theme-primary focus:outline-none py-3 pl-4 pr-4 text-theme-text-primary sm:mb-0 transition-all duration-200"
                       name="email"
                       required
@@ -192,12 +160,12 @@ import nav from "../data/navigation.json";
                   <label
                     for="message"
                     class="block pb-2 text-xs font-semibold uppercase tracking-wider text-theme-text-primary"
-                  >Message</label><textarea
+                  >Μήνυμα</label><textarea
                     id="message"
                     name="message"
                     cols="30"
                     rows="5"
-                    placeholder="Write your message..."
+                    placeholder="Γράψτε το μήνυμά σας..."
                     required
                     class="mb-2 w-full rounded-lg bg-white ring-1 ring-gray-300 focus:ring-2 focus:ring-theme-primary focus:outline-none py-3 pl-4 pr-4 text-theme-text-primary sm:mb-0 transition-all duration-200"
                   ></textarea>
@@ -207,11 +175,12 @@ import nav from "../data/navigation.json";
                 <button
                   type="submit"
                   class="w-full bg-theme-primary hover:bg-theme-primary-dark text-white px-6 py-3 text-lg font-semibold rounded-lg sm:mb-0 transition-all duration-300 hover:shadow-lg"
-                  >Send Message</button
                 >
+                  Αποστολή Μηνύματος
+                </button>
               </div>
               <p class="mt-4 text-sm text-theme-text-muted">
-                Demo form: connect this form to your preferred form provider before launch.
+                Φόρμα επίδειξης: συνδέστε αυτή τη φόρμα με έναν πάροχο φορμών πριν τη δημοσίευση.
               </p>
               <p id="contactFormStatus" class="mt-3 text-sm font-medium text-theme-primary" role="status" aria-live="polite"></p>
             </form>
@@ -227,7 +196,7 @@ import nav from "../data/navigation.json";
         <div class="h-[400px] w-full rounded-2xl overflow-hidden shadow-xl">
           <iframe
             src="https://maps.google.com/maps?q=springfield+illinois&t=&z=13&ie=UTF8&iwloc=&output=embed"
-            title="Map showing the Viva Medical demo office in Springfield, Illinois"
+            title="Χάρτης που δείχνει το γραφείο επίδειξης της Viva Medical"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             class="left-0 top-0 h-full w-full"
@@ -250,7 +219,7 @@ import nav from "../data/navigation.json";
       event.preventDefault();
       if (!form.reportValidity()) return;
       status.textContent =
-        "This demo form is working locally. Connect a form provider to receive submissions.";
+        "Αυτή η δοκιμαστική φόρμα λειτουργεί τοπικά. Συνδέστε έναν πάροχο φορμών για να λαμβάνετε υποβολές.";
     });
   }
 
